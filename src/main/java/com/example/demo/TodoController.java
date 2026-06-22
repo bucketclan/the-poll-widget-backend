@@ -19,6 +19,7 @@ public class TodoController {
         save(new Todo(null, "Buy groceries", false));
         save(new Todo(null, "Read a book", false));
         save(new Todo(null, "Finish projects", true));
+        save(new Todo(null, "do something else", true));
     }
 
     @GetMapping
