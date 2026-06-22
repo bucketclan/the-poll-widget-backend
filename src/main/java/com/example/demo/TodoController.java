@@ -18,7 +18,7 @@ public class TodoController {
         // seed with some hardcoded data
         save(new Todo(null, "Buy groceries", false));
         save(new Todo(null, "Read a book", false));
-        save(new Todo(null, "Finish project", true));
+        save(new Todo(null, "Finish projects", true));
     }
 
     @GetMapping
